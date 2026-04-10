@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+:root {
+  --nb-bg: #fff4cc;
+  --nb-paper: #fffef8;
+  --nb-ink: #161616;
+  --nb-yellow: #ffd53d;
+  --nb-pink: #ff6ec7;
+  --nb-green: #4ade80;
+  --nb-blue: #61dafb;
+}
+
+body {
+  background: var(--nb-bg);
+  color: var(--nb-ink);
+}
+
