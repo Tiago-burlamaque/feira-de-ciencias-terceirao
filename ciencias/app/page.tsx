@@ -58,7 +58,7 @@ export default function Home() {
   const [submitted, setSubmitted] = useState(false);
 
   const score = useMemo(() => {
-    return answers.reduce((acc, value, index) => {
+    return answers.reduce<number>((acc, value, index) => {
       if (value === questions[index].answer) return acc + 1;
       return acc;
     }, 0);
